@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "noviqerp": {
+      "type": "http",
+      "url": "https://erp.noviqtechnologies.net/mcp"
+    }
+  }
+}

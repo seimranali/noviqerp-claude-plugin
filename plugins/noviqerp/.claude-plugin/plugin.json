@@ -1,0 +1,21 @@
+{
+  "name": "noviqerp",
+  "version": "0.5.18",
+  "description": "Read NoviqERP ledgers, financial statements and aged debt, and raise quotations, orders, invoices and vouchers, over a secure OAuth connection to your own company.",
+  "author": {
+    "name": "Noviq Technologies",
+    "url": "https://noviqtechnologies.net/"
+  },
+  "homepage": "https://noviqtechnologies.net/",
+  "repository": "https://github.com/seimranali/noviqerp-claude-plugin",
+  "license": "SEE LICENSE IN LICENSE",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://noviqtechnologies.net/privacy-policy",
+  "keywords": [
+    "erp",
+    "accounting",
+    "invoicing",
+    "ledger",
+    "mcp"
+  ]
+}

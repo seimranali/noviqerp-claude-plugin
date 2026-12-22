@@ -1,0 +1,22 @@
+{
+  "name": "noviq",
+  "description": "Noviq Technologies plugins for Claude Code: connect a NoviqERP company to read its books and raise its documents.",
+  "owner": {
+    "name": "Noviq Technologies",
+    "url": "https://noviqtechnologies.net/"
+  },
+  "plugins": [
+    {
+      "name": "noviqerp",
+      "source": "./plugins/noviqerp",
+      "description": "Read NoviqERP ledgers, financial statements and aged debt, and raise quotations, orders, invoices and vouchers, over a secure OAuth connection to your own company.",
+      "category": "productivity",
+      "keywords": [
+        "erp",
+        "accounting",
+        "invoicing",
+        "ledger"
+      ]
+    }
+  ]
+}
