@@ -1,6 +1,6 @@
 {
   "name": "noviqerp",
-  "version": "0.5.18",
+  "version": "0.5.19",
   "description": "Read NoviqERP ledgers, financial statements and aged debt, and raise quotations, orders, invoices and vouchers, over a secure OAuth connection to your own company.",
   "author": {
     "name": "Noviq Technologies",

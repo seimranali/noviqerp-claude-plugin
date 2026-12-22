@@ -2,16 +2,8 @@
 
 Connect a NoviqERP company to Claude: read its books, and raise its documents.
 
-```
-/plugin install noviqerp --marketplace seimranali/noviqerp-claude-plugin
-```
-
-In the Claude app or on claude.ai, add it as a custom connector instead — Settings → Connectors →
-Add custom connector, with your own NoviqERP origin:
-
-```
-https://erp.noviqtechnologies.net/mcp
-```
+In the Claude app or on claude.ai, the same connection is a custom connector on the Connectors
+page, with the address of your NoviqERP server: `https://erp.noviqtechnologies.net/mcp`.
 
 Self-hosted? Use your own origin, `https://erp.yourcompany.com/mcp`. Claude cannot reach localhost
 or a private network address.
@@ -48,8 +40,8 @@ stock, or runs payroll.
 
 ## Access is granted by you, not by Claude
 
-Sign-in is your own NoviqERP account, over OAuth with PKCE. There is no API key to paste and no
-credential stored on Claude's side.
+Sign-in is your own NoviqERP account, over OAuth with PKCE. There is nothing to paste, and Claude
+keeps no password of yours.
 
 The sign-in page offers two levels, with read-only selected by default:
 
@@ -78,5 +70,5 @@ See the [privacy policy](https://noviqtechnologies.net/privacy-policy).
 [noviqtechnologies.net/contact](https://noviqtechnologies.net/contact) ·
 [terms](https://noviqtechnologies.net/terms)
 
-The plugin is generated from the NoviqERP source tree; the MCP server it talks to ships with
+The plugin is generated from the NoviqERP source tree; the server it talks to ships with
 NoviqERP 0.5.18 and later.
